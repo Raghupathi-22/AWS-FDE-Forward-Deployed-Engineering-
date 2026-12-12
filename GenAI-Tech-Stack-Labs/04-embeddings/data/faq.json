@@ -1,0 +1,17 @@
+[
+  {"id": "FAQ-01", "category": "billing", "question": "What is your refund policy?", "answer": "We offer a full refund within 30 days of purchase if the product is unused. Refunds are processed to the original payment method within 5-7 business days."},
+  {"id": "FAQ-02", "category": "billing", "question": "Which payment methods do you accept?", "answer": "We accept credit cards, debit cards, UPI, net banking and Amazon Pay. Cash on delivery is available for orders under 10,000 INR."},
+  {"id": "FAQ-03", "category": "billing", "question": "Why is there an extra charge on my invoice?", "answer": "Extra charges are usually GST, a convenience fee for express orders, or a currency conversion fee from your bank."},
+  {"id": "FAQ-04", "category": "orders", "question": "How long does it take to ship my order?", "answer": "Standard orders ship in 3-5 business days. Express orders ship within 24 hours in metro cities."},
+  {"id": "FAQ-05", "category": "orders", "question": "How do I track my order?", "answer": "Open My Orders, select the order ID (for example ORD-1234) and click Track to see the courier status."},
+  {"id": "FAQ-06", "category": "orders", "question": "Can I cancel an order after placing it?", "answer": "You can cancel an order before it is dispatched. After dispatch, please request a return instead."},
+  {"id": "FAQ-07", "category": "account", "question": "How do I reset my login credentials?", "answer": "Click Forgot Login on the sign-in page. We email a one-time link that is valid for 15 minutes."},
+  {"id": "FAQ-08", "category": "account", "question": "How do I enable two-factor authentication?", "answer": "Go to Settings, then Security, and turn on 2FA. You can use an authenticator app or SMS codes."},
+  {"id": "FAQ-09", "category": "account", "question": "How do I delete my account permanently?", "answer": "Raise a request from Settings, then Privacy. Your data is erased within 30 days as required by data protection law."},
+  {"id": "FAQ-10", "category": "technical", "question": "The mobile app crashes when I open it. What should I do?", "answer": "Update to the latest app version, clear the app cache and restart your phone. If the issue continues, contact support with your device model."},
+  {"id": "FAQ-11", "category": "technical", "question": "Which browsers are supported?", "answer": "We support the latest two versions of Chrome, Edge, Firefox and Safari."},
+  {"id": "FAQ-12", "category": "hr", "question": "How much annual leave do employees get?", "answer": "Full-time employees get 24 days of paid annual leave per year, plus 12 public holidays."},
+  {"id": "FAQ-13", "category": "hr", "question": "What is the work from home policy?", "answer": "Employees may work remotely up to 2 days per week with manager approval."},
+  {"id": "FAQ-14", "category": "insurance", "question": "Does my policy cover vehicle damage from floods?", "answer": "Comprehensive vehicle policies cover flood damage. Third-party only policies do not cover damage to your own vehicle."},
+  {"id": "FAQ-15", "category": "insurance", "question": "Do I need a physician report to file a health claim?", "answer": "Yes. Attach the physician report, the hospital bills and the discharge summary to your claim form."}
+]

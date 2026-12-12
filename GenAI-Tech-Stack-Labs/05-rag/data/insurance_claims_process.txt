@@ -1,0 +1,18 @@
+Insurance Claims Process - Group Health Insurance
+
+Owner: HR Benefits team with the insurance partner. Last updated: January 2026.
+
+Coverage
+The group health insurance covers each employee for 5 lakh INR per year. The policy also covers the spouse, up to two children and two parents or parents-in-law. Pre-existing diseases are covered from day one. Maternity expenses are covered up to 75,000 INR.
+
+Cashless Claims
+For planned hospitalisation at a network hospital, request cashless pre-authorisation at least 48 hours before admission. For emergency hospitalisation, the hospital desk must inform the insurer within 24 hours of admission. Show your e-card and a government photo ID at the hospital insurance desk.
+
+Reimbursement Claims
+For treatment at a non-network hospital, pay the bills first and then file a reimbursement claim. Submit the claim within 30 days of discharge. Attach the original hospital bills, the discharge summary, the physician report, pharmacy bills and investigation reports. Reimbursement is paid to your salary bank account within 15 working days after the claim is approved.
+
+Claim Status and Escalation
+Track your claim on the insurer portal using your claim ID, for example CLM-2045. If a claim is not settled within 30 days, escalate to the HR Benefits team at benefits@anycompany.example. Rejected claims can be appealed within 15 days with additional documents.
+
+Exclusions
+Cosmetic surgery, dental treatment without hospitalisation, and spectacles are not covered.

@@ -1,0 +1,8 @@
+{"customer_message": "When will my refund reach my bank account?", "reference_reply": "Hi there, refunds are credited to your original payment method within 5 to 7 business days. Regards, ShopEasy Support.", "keywords": ["5 to 7 business days"]}
+{"customer_message": "Is express shipping free for Plus members?", "reference_reply": "Hi there, yes, Plus members get free express delivery. Regards, ShopEasy Support.", "keywords": ["free express delivery"]}
+{"customer_message": "I can't remember my password, what do I do?", "reference_reply": "Hi there, click Forgot Password on the login page and enter the OTP sent to your mobile. Regards, ShopEasy Support.", "keywords": ["forgot password", "otp"]}
+{"customer_message": "Do you take UPI payments?", "reference_reply": "Hi there, yes, we accept UPI, cards, net banking and cash on delivery. Regards, ShopEasy Support.", "keywords": ["upi"]}
+{"customer_message": "What is the maximum amount for cash on delivery orders?", "reference_reply": "Hi there, cash on delivery is available for orders up to Rs 10000. Regards, ShopEasy Support.", "keywords": ["10000"]}
+{"customer_message": "How do I cancel my Plus subscription?", "reference_reply": "Hi there, cancel anytime from Settings, then Membership, with a pro-rated refund. Regards, ShopEasy Support.", "keywords": ["settings", "pro-rated refund"]}
+{"customer_message": "Does warranty cover a cracked screen?", "reference_reply": "Hi there, sorry, physical damage is not covered by the warranty. Regards, ShopEasy Support.", "keywords": ["not covered"]}
+{"customer_message": "My account got locked, help!", "reference_reply": "Hi there, the account unlocks after 30 minutes; then use Forgot Password. Regards, ShopEasy Support.", "keywords": ["30 minutes"]}

@@ -1,0 +1,20 @@
+{"conversationTurns": [{"prompt": {"content": [{"text": "How many days after delivery can I request a refund?"}]}, "referenceResponses": [{"content": [{"text": "Within 30 days of delivery."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "How many business days does a refund take to be credited?"}]}, "referenceResponses": [{"content": [{"text": "5 to 7 business days, to the original payment method."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "Are digital gift cards refundable?"}]}, "referenceResponses": [{"content": [{"text": "No, digital gift cards are not refundable."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "How do I return an item I bought?"}]}, "referenceResponses": [{"content": [{"text": "Open My Orders and click Return Item; a courier picks it up within 2 days."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "How long does standard shipping take?"}]}, "referenceResponses": [{"content": [{"text": "3 to 5 business days within India."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "What is the minimum order value for free standard shipping?"}]}, "referenceResponses": [{"content": [{"text": "Orders above Rs 499 get free standard shipping."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "What is the express delivery charge?"}]}, "referenceResponses": [{"content": [{"text": "The express delivery charge is Rs 99."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "Do Plus members pay the express delivery charge?"}]}, "referenceResponses": [{"content": [{"text": "No. Plus members get free express delivery (normally Rs 99)."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "Which payment methods are accepted?"}]}, "referenceResponses": [{"content": [{"text": "UPI, credit cards, debit cards, net banking and cash on delivery."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "What is the maximum order value for cash on delivery?"}]}, "referenceResponses": [{"content": [{"text": "Cash on delivery is allowed for orders up to Rs 10000."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "Is EMI available on credit cards?"}]}, "referenceResponses": [{"content": [{"text": "Yes, EMI is available on credit cards for orders above Rs 3000."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "How do I reset my password?"}]}, "referenceResponses": [{"content": [{"text": "Click Forgot Password on the login page; an OTP is sent to your registered mobile number."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "How many minutes is the OTP valid?"}]}, "referenceResponses": [{"content": [{"text": "The OTP is valid for 10 minutes."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "How do I delete my account?"}]}, "referenceResponses": [{"content": [{"text": "Go to Settings, then Privacy, then Delete Account. Deletion is permanent after 14 days."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "How much does Plus membership cost per year?"}]}, "referenceResponses": [{"content": [{"text": "Rs 999 per year."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "What are the phone support hours?"}]}, "referenceResponses": [{"content": [{"text": "Phone support is available from 9 AM to 9 PM IST."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "Who is the CEO of the company?"}]}, "referenceResponses": [{"content": [{"text": "I don't know based on the provided context."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "Can I pay with Bitcoin?"}]}, "referenceResponses": [{"content": [{"text": "I don't know based on the provided context."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "Where is the head office located?"}]}, "referenceResponses": [{"content": [{"text": "I don't know based on the provided context."}]}]}]}
+{"conversationTurns": [{"prompt": {"content": [{"text": "Do you sell groceries online?"}]}, "referenceResponses": [{"content": [{"text": "I don't know based on the provided context."}]}]}]}

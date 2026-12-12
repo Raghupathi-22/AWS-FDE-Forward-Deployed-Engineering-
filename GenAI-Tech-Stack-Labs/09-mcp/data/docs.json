@@ -1,0 +1,22 @@
+[
+  {
+    "id": "DOC-1",
+    "title": "Refund policy",
+    "text": "Items can be returned within 30 days of delivery for a full refund. Refunds above 100 USD need manager approval."
+  },
+  {
+    "id": "DOC-2",
+    "title": "Shipping zones",
+    "text": "Domestic shipping costs 5 USD plus 2 USD per kg. International shipping costs 20 USD plus 8 USD per kg."
+  },
+  {
+    "id": "DOC-3",
+    "title": "Warranty",
+    "text": "Electronics include a 1 year warranty. Start a warranty claim with your order ID."
+  },
+  {
+    "id": "DOC-4",
+    "title": "Account security",
+    "text": "Reset your password from the login page. We never ask for your password by email or phone."
+  }
+]
