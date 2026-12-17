@@ -1,0 +1,11 @@
+Password Reset:
+Use SSO portal and choose Forgot Password.
+MFA validation is mandatory.
+
+Laptop Issue:
+Raise a ticket with category Hardware > Laptop.
+Standard SLA for first response is 4 business hours.
+
+VPN Access:
+Submit VPN access request in ServiceDesk.
+Manager and Security approval are required.
